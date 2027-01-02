@@ -3,24 +3,24 @@
 class Mosio < Formula
   desc "Programmatic video engine for AI agents: HTML scenes in, deterministic MP4 out"
   homepage "https://mosio.me"
-  version "0.2.3"
+  version "0.2.4"
   license any_of: ["MIT", "Apache-2.0"]
 
   on_macos do
     on_arm do
       url "https://github.com/usemosio/mosio/releases/download/v#{version}/mosio-darwin-arm64.tar.gz"
-      sha256 "bb295bc347ccd096ed2c3bf2ca5d54c72e4385948894a7c910850d6b9ac52fc4"
+      sha256 "ab26814b14ce6dd12977dc39ed1bec93f346abf8e70fe9bbfc02a0e9500756d7"
     end
     on_intel do
       url "https://github.com/usemosio/mosio/releases/download/v#{version}/mosio-darwin-x64.tar.gz"
-      sha256 "5f053d55b278a6bd192ad336898df72aedf079dd6045ff65542de64ba9529035"
+      sha256 "972d1bcff238de5a32ba4225d3f7bbc82c8ebdaf8c45793988184ad50dd9b612"
     end
   end
 
   on_linux do
     on_intel do
       url "https://github.com/usemosio/mosio/releases/download/v#{version}/mosio-linux-x64.tar.gz"
-      sha256 "1819d3f0b4cf21cda9cbb157d3203980187bc9f07bf32b8e6831af572dd76eb1"
+      sha256 "f2b4f42f46595e9088f7c1455786b37de576c819f18831573fefee2aef0a9b69"
     end
   end
 
